@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="https://kdinesh.in">
+    <img src="kdinesh-github-banner.svg" alt="kdinesh.in — Hands-on guides for cloud, Kubernetes & AI" width="100%">
+  </a>
+</p>
 # Hi, I'm DineshReddy 👋
 
 **Cloud & Platform Engineer · Virtualization · OpenShift · Kubernetes · OpenStack**
